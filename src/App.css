@@ -1,0 +1,336 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.fullContainer{
+    width:100%;
+    height:auto;
+    overflow-x: hidden;
+}
+
+.container{
+    width:100%;
+    height: auto;
+    background-color: white;   
+}
+
+header{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100vw;
+    z-index: 10;
+    height:80px;
+    display: grid;
+    grid-template-columns: 150px auto 150px;
+    background:linear-gradient(to bottom, 
+    white 0%,
+    #608fda 100%
+    );
+    
+   
+    color: white;
+}
+
+header div, header nav, .logo_container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header div, header nav{
+    gap:10px;
+    font-weight: 700;
+}
+
+header nav{
+    gap:60px;
+}
+
+.logo_button{
+ width:40px;
+ height:40px;
+ border-radius: 50%;
+ border: none;
+}
+
+.notification_container button{
+    height:40px;
+    width:40px;
+    border-radius: 50%;
+    border:none;
+}
+
+.heroContainer{
+   position: fixed;
+  
+   width: 100vw;
+   height:100vh ;
+   z-index: 1;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+}
+
+
+.heroContainer p{
+    z-index: 1;
+    color:#608fda;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.moving_div{
+    box-shadow: 5px 5px 10px rgb(55, 55, 55),
+                -5px -5px 10px rgb(47, 46, 46),
+                5px -5px 10px rgb(53, 53, 53),
+                -5px 5px 10px rgb(32, 32, 32),
+                10px 10px 10px rgba(55, 55, 55,0.5),
+                -10px -10px 10px rgba(55, 55, 55,0.5),
+                 10px -10px 10px rgba(55, 55, 55,0.5),
+                 -10px 10px 10px rgba(55, 55, 55,0.5),
+                 -10px 0px 10px rgba(55, 55, 55,0.5),
+                 0px -10px 10px rgba(55, 55, 55,0.5),
+                 0px 10px 10px rgba(55, 55, 55,0.5),
+                 10px 0px 10px rgba(55, 55, 55,0.5)
+    ;
+}
+
+.slidingContainer{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom:0;
+}
+
+.slidingContainer_inner ,  .slidingContainer_innerRight{
+    z-index: 1;
+    width: 100vw;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(10,1fr);  
+}
+
+.slidingContainer_inner button,  .slidingContainer_innerRight button{
+    margin:20px;
+    margin-top: 0px;
+    width:85%;
+    height: 50px;
+    border: none;
+    z-index: 1;
+    background-color: rgb(217, 234, 241);
+    border-radius: 5px;
+}
+
+ .slidingContainer_innerRight button{
+    height: 100px;
+ }
+
+.spacingContainer{
+    width:100vw;
+    height:100vh;
+    background: transparent;
+    z-index: 3;
+}
+
+
+.container1{
+    position: relative;
+ 
+    width:100vw;
+    height: 100vh;
+    background-color:  rgb(168, 203, 237);
+    color:white;
+    z-index:5;
+    display: grid;
+    grid-template-rows: 0.8fr 1fr;
+}
+
+.container1_text{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    
+}
+
+.container1_text p{
+    width:50%;
+    text-align: center;
+    margin-top:10px;
+    font-size: 18px;
+}
+
+.container1_text_topic{
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.container1_buttonTitle {
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 900;
+   
+}
+
+.container1_button{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+.container1_button p{
+    font-size: 14px;
+}
+
+.container1_button button:hover{
+   opacity: 0.8;
+
+}
+
+
+.container1_button button:active{
+    scale:0.97;
+}
+
+.container1_button div{
+    margin: 20px;
+    border: 3px solid rgba(240, 239, 239,0.5) ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.container1_button button{
+    width:90%;
+    height: 200px;
+    border: none;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.container2{
+    padding-top: 40px;
+    width:100vw;
+    height:100vh;
+    background-color: white;
+    position: relative;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.container2_button_container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin-top:20px;
+    margin-left:20px ;
+
+}
+
+.container2_button_container button{
+    width:90%;
+    height: 250px;
+    text-align: center;
+    margin-top: 10px;
+    border: none;
+    background-color: rgb(168, 203, 237);
+    border-radius: 10px ;
+    color: white;
+   font-weight: 700;
+   font-size: 18px;
+}
+
+.choosing_option_container{
+    margin: 20px 0px 0px 20px;
+    width:100vw;
+    display: flex;
+    justify-content: center;
+}
+
+.choosing_option_container button{
+    height:15px;
+    width:15px;
+    border:none;
+    border-radius: 50%;
+    margin-right: 10px;
+    background-color: rgb(190, 189, 189);
+}
+
+
+.container3{
+    width:100vw;
+    height:100vh;
+    position: relative;
+    z-index: 5;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+  
+}
+
+.container3_text_main{
+    font-weight: bold;
+    text-align: center;
+    color: #608fda;
+}
+
+.container3_description {
+   text-align: center; 
+   color: #608fda;
+}
+
+.container3_button{
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+   
+
+}
+
+.container3_button button{
+    background-color: rgb(217, 234, 241);
+    border:none;
+}
+
+.container3_button1{
+    display: flex;
+}
+
+.container3_button1 button{
+   height:150px;
+   width:410px;
+   margin: 20px 20px 20px 10px;
+   
+}
+
+.container3_button2{
+    display: flex;
+}
+
+.container3_button2 button{
+    height:300px;
+    width:200px;
+    margin:10px;
+
+}
+
+footer{
+    width: 110vw;
+    height:120px;
+    position: absolute;
+    bottom: 0;
+    background-color: #608fda;
+}
